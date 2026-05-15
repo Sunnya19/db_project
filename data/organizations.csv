@@ -1,0 +1,21 @@
+organization_id,name,country,founded_date,website,status
+1,North Peak Esports,Germany,2013-02-06,https://northpeakesports.gg,active
+2,Iron Fox,Sweden,2014-03-07,https://ironfox.gg,active
+3,NovaCore,Poland,2015-04-08,https://novacore.gg,active
+4,Red Comet,France,2016-05-09,https://redcomet.gg,active
+5,Eclipse Unit,Spain,2017-06-10,https://eclipseunit.gg,active
+6,Polar Crown,Russia,2018-07-11,https://polarcrown.gg,active
+7,Titan Forge,Denmark,2019-08-12,https://titanforge.gg,active
+8,Vertex Pulse,United Kingdom,2012-09-13,https://vertexpulse.gg,active
+9,Blue Ember,Brazil,2013-10-14,https://blueember.gg,active
+10,Frostline,Canada,2014-11-15,https://frostline.gg,active
+11,Shadow Orbit,USA,2015-12-16,https://shadoworbit.gg,active
+12,Zenith Crew,Finland,2016-01-17,https://zenithcrew.gg,active
+13,Amber Vortex,Norway,2017-02-18,https://ambervortex.gg,active
+14,Solar Pact,Serbia,2018-03-19,https://solarpact.gg,active
+15,Raven Strike,Czech Republic,2019-04-20,https://ravenstrike.gg,active
+16,Crystal Frame,Romania,2012-05-21,https://crystalframe.gg,inactive
+17,Ghost Harbor,Lithuania,2013-06-22,https://ghostharbor.gg,inactive
+18,Prime Ash,Netherlands,2014-07-23,https://primeash.gg,inactive
+19,Lunar Drift,Turkey,2015-08-24,https://lunardrift.gg,disbanded
+20,Obsidian Path,Portugal,2016-09-25,https://obsidianpath.gg,disbanded

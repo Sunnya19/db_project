@@ -1,0 +1,116 @@
+player_id,nickname,first_name,last_name,country,birth_date,main_role,current_status
+1,vexdash1,Alex,Kovacs,United Kingdom,1998-03-06,awper,active
+2,ghostshift2,Nikita,Novak,Czech Republic,1999-05-07,igl,active
+3,stormstrike3,Maksim,Nowak,Sweden,2000-07-08,support,active
+4,voidhawk4,Ivan,Costa,Brazil,2001-09-09,lurker,active
+5,flaredash5,Lukas,Larsen,Romania,2002-11-10,rifler,active
+6,pulseshift6,Noah,Rossi,Poland,2003-01-11,awper,active
+7,lynxstrike7,Liam,Svensson,Canada,2004-03-12,igl,active
+8,echohawk8,Mason,Zoric,Lithuania,1997-05-13,support,active
+9,shadedash9,Ethan,Ivanov,France,1998-07-14,lurker,active
+10,aceshift10,Leo,Andersson,USA,1999-09-15,rifler,active
+11,vexstrike11,Milan,Bauer,Netherlands,2000-11-16,awper,active
+12,ghosthawk12,Jan,Horvat,Spain,2001-01-17,igl,active
+13,stormdash13,Pavel,Romanov,Finland,2002-03-18,support,active
+14,voidshift14,Dmitry,Tomic,Turkey,2003-05-19,lurker,active
+15,flarestrike15,Artem,Marin,Russia,2004-07-20,rifler,active
+16,pulsehawk16,Sergey,Savic,Norway,1997-09-21,awper,active
+17,lynxdash17,Viktor,Volkov,Portugal,1998-11-22,igl,active
+18,echoshift18,Daniel,Muller,Denmark,1999-01-23,support,active
+19,shadestrike19,Adam,Petrov,Serbia,2000-03-24,lurker,active
+20,acehawk20,Oskar,Hansen,Germany,2001-05-05,rifler,active
+21,vexdash21,Mateo,Silva,United Kingdom,2002-07-06,awper,active
+22,ghostshift22,Jonas,Keller,Czech Republic,2003-09-07,igl,active
+23,stormstrike23,Filip,Dubois,Sweden,2004-11-08,support,active
+24,voidhawk24,Denis,Mikic,Brazil,1997-01-09,lurker,active
+25,flaredash25,Andrei,Kowalski,Romania,1998-03-10,rifler,active
+26,pulseshift26,Ilya,Petrescu,Poland,1999-05-11,awper,active
+27,lynxstrike27,Anton,Duarte,Canada,2000-07-12,igl,active
+28,echohawk28,Roman,Benedek,Lithuania,2001-09-13,support,active
+29,shadedash29,Mark,Pereira,France,2002-11-14,lurker,active
+30,aceshift30,Marek,Dobrev,USA,2003-01-15,rifler,active
+31,vexstrike31,Tim,Radu,Netherlands,2004-03-16,awper,active
+32,ghosthawk32,Erik,Dvorak,Spain,1997-05-17,igl,active
+33,stormdash33,Oliver,Klein,Finland,1998-07-18,support,active
+34,voidshift34,Kai,Sidorov,Turkey,1999-09-19,lurker,active
+35,flarestrike35,Victor,Johansson,Russia,2000-11-20,rifler,active
+36,pulsehawk36,Samuel,Smirnov,Norway,2001-01-21,awper,active
+37,lynxdash37,Martin,Jensen,Portugal,2002-03-22,igl,active
+38,echoshift38,Peter,Berg,Denmark,2003-05-23,support,active
+39,shadestrike39,Stefan,Schmidt,Serbia,2004-07-24,lurker,active
+40,acehawk40,Tomas,Popescu,Germany,1997-09-05,rifler,active
+41,vexdash41,Lucas,Vukovic,United Kingdom,1998-11-06,awper,active
+42,ghostshift42,David,Huber,Czech Republic,1999-01-07,igl,active
+43,stormstrike43,Emil,Nikolic,Sweden,2000-03-08,support,active
+44,voidhawk44,Matias,Mendes,Brazil,2001-05-09,lurker,active
+45,flaredash45,Jakub,Kral,Romania,2002-07-10,rifler,active
+46,pulseshift46,Artur,Matic,Poland,2003-09-11,awper,active
+47,lynxstrike47,Yuri,Bartos,Canada,2004-11-12,igl,active
+48,echohawk48,Kamil,Varga,Lithuania,1997-01-13,support,active
+49,shadedash49,Ruben,Markovic,France,1998-03-14,lurker,active
+50,aceshift50,Renat,Stojanov,USA,1999-05-15,rifler,active
+51,vexstrike51,Alex,Kovacs,Netherlands,2000-07-16,awper,active
+52,ghosthawk52,Nikita,Novak,Spain,2001-09-17,igl,active
+53,stormdash53,Maksim,Nowak,Finland,2002-11-18,support,active
+54,voidshift54,Ivan,Costa,Turkey,2003-01-19,lurker,active
+55,flarestrike55,Lukas,Larsen,Russia,2004-03-20,rifler,active
+56,pulsehawk56,Noah,Rossi,Norway,1997-05-21,awper,active
+57,lynxdash57,Liam,Svensson,Portugal,1998-07-22,igl,active
+58,echoshift58,Mason,Zoric,Denmark,1999-09-23,support,active
+59,shadestrike59,Ethan,Ivanov,Serbia,2000-11-24,lurker,active
+60,acehawk60,Leo,Andersson,Germany,2001-01-05,rifler,active
+61,vexdash61,Milan,Bauer,United Kingdom,2002-03-06,awper,active
+62,ghostshift62,Jan,Horvat,Czech Republic,2003-05-07,igl,active
+63,stormstrike63,Pavel,Romanov,Sweden,2004-07-08,support,active
+64,voidhawk64,Dmitry,Tomic,Brazil,1997-09-09,lurker,active
+65,flaredash65,Artem,Marin,Romania,1998-11-10,rifler,active
+66,pulseshift66,Sergey,Savic,Poland,1999-01-11,awper,active
+67,lynxstrike67,Viktor,Volkov,Canada,2000-03-12,igl,active
+68,echohawk68,Daniel,Muller,Lithuania,2001-05-13,support,active
+69,shadedash69,Adam,Petrov,France,2002-07-14,lurker,active
+70,aceshift70,Oskar,Hansen,USA,2003-09-15,rifler,active
+71,vexstrike71,Mateo,Silva,Netherlands,2004-11-16,awper,active
+72,ghosthawk72,Jonas,Keller,Spain,1997-01-17,igl,active
+73,stormdash73,Filip,Dubois,Finland,1998-03-18,support,active
+74,voidshift74,Denis,Mikic,Turkey,1999-05-19,lurker,active
+75,flarestrike75,Andrei,Kowalski,Russia,2000-07-20,rifler,active
+76,pulsehawk76,Ilya,Petrescu,Norway,2001-09-21,controller,active
+77,lynxdash77,Anton,Duarte,Portugal,2002-11-22,sentinel,active
+78,echoshift78,Roman,Benedek,Denmark,2003-01-23,initiator,active
+79,shadestrike79,Mark,Pereira,Serbia,2004-03-24,flex,active
+80,acehawk80,Marek,Dobrev,Germany,1997-05-05,duelist,active
+81,vexdash81,Tim,Radu,United Kingdom,1998-07-06,controller,active
+82,ghostshift82,Erik,Dvorak,Czech Republic,1999-09-07,sentinel,active
+83,stormstrike83,Oliver,Klein,Sweden,2000-11-08,initiator,active
+84,voidhawk84,Kai,Sidorov,Brazil,2001-01-09,flex,active
+85,flaredash85,Victor,Johansson,Romania,2002-03-10,duelist,active
+86,pulseshift86,Samuel,Smirnov,Poland,2003-05-11,controller,active
+87,lynxstrike87,Martin,Jensen,Canada,2004-07-12,sentinel,active
+88,echohawk88,Peter,Berg,Lithuania,1997-09-13,initiator,active
+89,shadedash89,Stefan,Schmidt,France,1998-11-14,flex,active
+90,aceshift90,Tomas,Popescu,USA,1999-01-15,duelist,active
+91,vexstrike91,Lucas,Vukovic,Netherlands,2000-03-16,controller,active
+92,ghosthawk92,David,Huber,Spain,2001-05-17,sentinel,active
+93,stormdash93,Emil,Nikolic,Finland,2002-07-18,initiator,active
+94,voidshift94,Matias,Mendes,Turkey,2003-09-19,flex,active
+95,flarestrike95,Jakub,Kral,Russia,2004-11-20,duelist,active
+96,pulsehawk96,Artur,Matic,Norway,1997-01-21,controller,active
+97,lynxdash97,Yuri,Bartos,Portugal,1998-03-22,offlane,active
+98,echoshift98,Kamil,Varga,Denmark,1999-05-23,support,active
+99,shadestrike99,Ruben,Markovic,Serbia,2000-07-24,hard_support,active
+100,acehawk100,Renat,Stojanov,Germany,2001-09-05,carry,active
+101,vexdash101,Alex,Kovacs,United Kingdom,2002-11-06,mid,active
+102,ghostshift102,Nikita,Novak,Czech Republic,2003-01-07,offlane,active
+103,stormstrike103,Maksim,Nowak,Sweden,2004-03-08,support,active
+104,voidhawk104,Ivan,Costa,Brazil,1997-05-09,hard_support,free_agent
+105,flaredash105,Lukas,Larsen,Romania,1998-07-10,carry,free_agent
+106,pulseshift106,Noah,Rossi,Poland,1999-09-11,mid,free_agent
+107,lynxstrike107,Liam,Svensson,Canada,2000-11-12,offlane,free_agent
+108,echohawk108,Mason,Zoric,Lithuania,2001-01-13,support,free_agent
+109,shadedash109,Ethan,Ivanov,France,2002-03-14,hard_support,free_agent
+110,aceshift110,Leo,Andersson,USA,2003-05-15,carry,inactive
+111,vexstrike111,Milan,Bauer,Netherlands,2004-07-16,mid,inactive
+112,ghosthawk112,Jan,Horvat,Spain,1997-09-17,offlane,inactive
+113,stormdash113,Pavel,Romanov,Finland,1998-11-18,support,retired
+114,voidshift114,Dmitry,Tomic,Turkey,1999-01-19,hard_support,retired
+115,flarestrike115,Artem,Marin,Russia,2000-03-20,carry,banned

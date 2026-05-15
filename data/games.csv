@@ -1,0 +1,21 @@
+game_id,title,genre,developer,release_year,is_active
+1,Counter-Strike 2,FPS,Valve,2023,True
+2,Valorant,FPS,Riot Games,2020,True
+3,Dota 2,MOBA,Valve,2013,True
+4,League of Legends,MOBA,Riot Games,2009,True
+5,Rainbow Six Siege,FPS,Ubisoft,2015,True
+6,Overwatch 2,Hero Shooter,Blizzard,2022,True
+7,Apex Legends,Battle Royale,Respawn,2019,True
+8,PUBG,Battle Royale,Krafton,2017,True
+9,Rocket League,Sports,Psyonix,2015,True
+10,Call of Duty,FPS,Activision,2003,True
+11,Halo Infinite,FPS,343 Industries,2021,True
+12,StarCraft II,RTS,Blizzard,2010,True
+13,EA Sports FC,Sports,EA Sports,2023,True
+14,Tekken 8,Fighting,Bandai Namco,2024,True
+15,Street Fighter 6,Fighting,Capcom,2023,True
+16,Mortal Kombat 1,Fighting,NetherRealm,2023,True
+17,Hearthstone,Card Game,Blizzard,2014,True
+18,Teamfight Tactics,Auto Battler,Riot Games,2019,True
+19,PUBG Mobile,Battle Royale,Tencent,2018,True
+20,Mobile Legends,MOBA,Moonton,2016,True
